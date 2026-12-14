@@ -13,9 +13,11 @@ Email Me 👉 ✉️ **[ankitlodhi546@gmail.com](mailto:ankitlodhi546@gmail.com)
 - 😄 **Pronouns:** He/Him
 - ⚡ **Fun fact:** I Love Tech and Tech Love Me 🚀
 
-
 ## 🌐 Socials:
-[![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/ankesh-lodhi/) [![Instagram](https://skillicons.dev/icons?i=instagram)](https://www.instagram.com/__xx_silent_boy_xx___/) [![Gmail](https://skillicons.dev/icons?i=gmail)](mailto:ankitlodhi546@gmail.com)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Ankesh-Lodhi/)
+[![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/ankesh-lodhi/)
+[![Instagram](https://skillicons.dev/icons?i=instagram)](https://www.instagram.com/__xx_silent_boy_xx___/)
+[![Gmail](https://skillicons.dev/icons?i=gmail)](mailto:ankitlodhi546@gmail.com)
 
 <!-- Snake Game Repo View -->
 

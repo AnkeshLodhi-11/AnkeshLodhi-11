@@ -27,8 +27,6 @@ Email Me 👉 ✉️ **[ankitlodhi546@gmail.com](mailto:ankitlodhi546@gmail.com)
 
 # 💻 Tech Stack:
 
-# 💻 Tech Stack
-
 ### 👨‍💻 Programming Languages & DSA
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
@@ -67,26 +65,39 @@ Email Me 👉 ✉️ **[ankitlodhi546@gmail.com](mailto:ankitlodhi546@gmail.com)
 ![Render](https://img.shields.io/badge/Render-%2346E3B7.svg?style=for-the-badge&logo=render&logoColor=black)
 ![MongoDB Atlas](https://img.shields.io/badge/MongoDB_Atlas-%2347A248.svg?style=for-the-badge&logo=mongodb&logoColor=white)
 
+## 📊 LeetCode Stats:
+
+![](https://leetcard.jacoblin.cool/Ankesh-Lodhi?theme=dark&font=Baloo&ext=heatmap)
+
+
 # 📊 GitHub Stats:
 
-![](https://github-readme-stats.shion.dev/api?username=AnkeshtLodhi-11&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=AnkeshtLodhi-11&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=AnkeshtLodhi-11&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+![](https://github-readme-stats.vercel.app/api?username=AnkeshLodhi-11&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
+
+![](https://streak-stats.demolab.com/?user=AnkeshLodhi-11&theme=dark&hide_border=false)<br/>
+
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=AnkeshLodhi-11&theme=dark&hide_border=false&layout=compact)
 
 ## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=AnkeshtLodhi-11&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
-### ✍️ Random Dev Quote
+![](https://github-profile-trophy.vercel.app/?username=AnkeshLodhi-11&theme=radical&no-frame=true&no-bg=true&margin-w=4)
+
+## ✍️ Random Dev Quote
+
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=AnkeshtLodhi-11&limit=5&theme=dark&combine_all_yearly_contributions=true)
+## 🔝 Top Contributed Repo
+
+![](https://github-contributor-stats.vercel.app/api?username=AnkeshLodhi-11&limit=5&theme=radical&combine_all_yearly_contributions=true)
 
 ---
-[![](https://komarev.com/ghpvc/?username=AnkeshtLodhi-11&icon=0&color=0)](https://visitcount.itsvg.in)
 
-  ## 💰 You can help me by Donating
-  [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/Ankesh Lodhi) 
+## 🙌 Thanks for Visiting!
 
+⭐ If you like my work, feel free to star my repositories.
+
+![](https://komarev.com/ghpvc/?username=AnkeshLodhi-11&color=blueviolet&style=flat-square&label=Profile+Views)
+
+**💻 Keep Learning | Keep Building | Keep Growing 🚀**
   
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) ->
